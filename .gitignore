@@ -1,0 +1,30 @@
+# STM32编译产物
+*.o
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+Objects/
+Listings/
+Debug/
+Release/
+
+# Keil IDE配置文件
+*.uvopt
+*.uvoptx
+*.uvgui*
+*.bak
+*.lnp
+*.htm
+*.sct
+
+# VSCode本地配置（不上传）
+.vscode/
+*.code-workspace
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store  # Mac系统特有

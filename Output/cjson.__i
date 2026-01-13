@@ -1,0 +1,6 @@
+-c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\Libraries\CMSIS -I ..\Libraries\STM32F10x_StdPeriph_Driver\inc -I ..\User -I ..\User\usart -I ..\User\led -I ..\User\SysTick -I ..\User\dht11 -I ..\User\lcd -I ..\User\flash -I ..\User\adc -I ..\User\beep -I ..\User\Common -I ..\User\esp8266 -I ..\User\Upload -I ..\User\GeneralTim -I ..\User\cJSON -I ..\User\bsp_fan
+-I.\RTE\_Intelligent_Air_Monitoring
+-IE:\kill\Keil\STM32F1xx_DFP\2.2.0\Device\Include
+-IE:\kill\ARM\CMSIS\Include
+-D__UVISION_VERSION="525" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD
+-o ..\output\cjson.o --omf_browse ..\output\cjson.crf --depend ..\output\cjson.d "..\User\cJSON\cJSON.c"
